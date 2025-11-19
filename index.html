@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio – King Rahman Moctarr Basiru</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#0ea5e9",
+            primarySoft: "#38bdf8",
+            darkBg: "#020617",
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .card {
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.55);
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-30 backdrop-blur bg-slate-950/80 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#hero" class="flex items-center gap-2">
+        <div class="h-9 w-9 rounded-full bg-primarySoft/15 flex items-center justify-center border border-primarySoft/60">
+          <span class="text-primarySoft font-semibold text-base">K</span>
+        </div>
+        <span class="font-semibold text-sm sm:text-base">King Rahman Moctarr Basiru</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-primarySoft transition">Profil</a>
+        <a href="#projects" class="hover:text-primarySoft transition">Projets</a>
+        <a href="#experience" class="hover:text-primarySoft transition">Expérience</a>
+        <a href="#skills" class="hover:text-primarySoft transition">Compétences</a>
+        <a href="#certifications" class="hover:text-primarySoft transition">Certifications</a>
+        <a href="#softskills" class="hover:text-primarySoft transition">Soft skills</a>
+        <a href="#contact" class="hover:text-primarySoft transition">Contact</a>
+      </nav>
+      <button id="navToggle" class="md:hidden p-2 rounded-lg border border-slate-700 hover:bg-slate-800">
+        <span class="sr-only">Menu</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none"
+             viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"
+                d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <!-- Menu mobile -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-800 bg-slate-950/95">
+      <nav class="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-3 text-sm">
+        <a href="#about" class="hover:text-primarySoft transition">Profil</a>
+        <a href="#projects" class="hover:text-primarySoft transition">Projets</a>
+        <a href="#experience" class="hover:text-primarySoft transition">Expérience</a>
+        <a href="#skills" class="hover:text-primarySoft transition">Compétences</a>
+        <a href="#certifications" class="hover:text-primarySoft transition">Certifications</a>
+        <a href="#softskills" class="hover:text-primarySoft transition">Soft skills</a>
+        <a href="#contact" class="hover:text-primarySoft transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="pt-16 pb-14 bg-gradient-to-b from-slate-950 via-slate-950 to-slate-900/60">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col-reverse lg:flex-row items-center gap-10">
+      <div class="w-full lg:w-3/5">
+        <p class="uppercase tracking-[0.25em] text-xs text-primarySoft/80 mb-4">
+          Data Science • Machine Learning • Data Engineering
+        </p>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4">
+          King Rahman Moctarr Basiru
+        </h1>
+        <p class="text-sm sm:text-base text-slate-300 mb-4 max-w-xl">
+          Master 2 Data Science &amp; Machine Learning à CY Cergy Paris Université, 
+          avec un parcours en Data Engineering. Je construis des pipelines de données
+          et des modèles de machine learning utilisables en production.
+        </p>
+        <!-- 
+        <p class="text-xs sm:text-sm text-slate-400 mb-6">
+          Actuellement à la recherche d’un stage R&amp;D de 6 mois à partir d’Avril 2026.
+        </p>
+        -->
+
+        <div class="flex flex-wrap items-center gap-3 mb-6">
+          <a href="#contact"
+            class="inline-flex items-center gap-2 bg-primarySoft text-slate-950 font-medium text-sm px-4 py-2.5 rounded-full hover:bg-primary transition">
+            Me contacter
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a href="#projects"
+            class="inline-flex items-center gap-2 border border-slate-700 text-sm px-4 py-2.5 rounded-full hover:border-primarySoft hover:text-primarySoft transition">
+            Voir mes projets
+          </a>
+        </div>
+
+        <div class="flex flex-wrap gap-3 text-xs sm:text-sm text-slate-300">
+          <div class="flex items-center gap-2">
+            <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Disponible pour un stage R&D de 6 mois (Avril 2026)
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-700/70">
+              Île-de-France
+            </span>
+            <span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-700/70">
+              Data Science &amp; ML
+            </span>
+            <span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-700/70">
+              Data Engineering
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-full lg:w-2/5 flex justify-center">
+        <div class="relative">
+          <div class="absolute -inset-1 bg-primarySoft/25 blur-2xl rounded-3xl"></div>
+          <div class="relative card rounded-3xl bg-slate-900/90 border border-slate-700 px-7 py-8 max-w-sm">
+            <p class="text-xs uppercase tracking-[0.2em] text-slate-400 mb-4">
+              Coordonnées
+            </p>
+            <div class="space-y-3 text-sm">
+              <div class="flex items-center gap-2">
+                <span class="text-slate-400">Email</span>
+                <a href="mailto:kingrahman98@hotmail.com"
+                  class="text-primarySoft ml-auto hover:underline">kingrahman98@hotmail.com</a>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-slate-400">LinkedIn</span>
+                <a href="http://www.linkedin.com/in/moctarr" target="_blank" rel="noreferrer"
+                  class="text-primarySoft ml-auto hover:underline">/in/moctarr</a>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-slate-400">GitHub</span>
+                <a href="https://github.com/SkillForge237" target="_blank" rel="noreferrer"
+                  class="text-primarySoft ml-auto hover:underline">@SkillForge237</a>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-slate-400">Localisation</span>
+                <span class="text-slate-200 ml-auto">Île-de-France</span>
+              </div>
+            </div>
+            <div class="mt-5 border-t border-slate-800 pt-4 text-xs text-slate-400">
+              Langues : Français (C2), Anglais (B2)
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PROFIL & FORMATION -->
+  <section id="about" class="py-10 border-t border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-[3fr,2fr] gap-10">
+      <div>
+        <h2 class="text-xl font-semibold mb-4 flex items-center gap-2">
+          <span class="h-6 w-1 rounded-full bg-primarySoft"></span>
+          Profil
+        </h2>
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-3">
+          Je m’intéresse particulièrement aux problématiques où les données ne sont pas 
+          qu’un livrable, mais un levier direct pour la prise de décision&nbsp;: 
+          monitoring temps réel, scoring, aide à la décision métier.
+        </p>
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-3">
+          Mon parcours combine <strong>Data Engineering</strong> (ingestion, 
+          transformation, orchestration) et <strong>Data Science / Machine Learning</strong> 
+          (préparation des données, modélisation, évaluation). 
+          J’aime travailler sur des pipelines de bout en bout&nbsp;: 
+          de la source de données jusqu’au dashboard ou au modèle déployé.
+        </p>
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          En stage, je recherche un environnement où je peux 
+          <strong>contribuer à des projets concrets</strong>, apprendre auprès d’équipes 
+          expérimentées et approfondir des sujets comme le streaming de données, 
+          le MLOps, et l’industrialisation des modèles de machine learning.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-semibold mb-4 flex items-center gap-2">
+          <span class="h-6 w-1 rounded-full bg-primarySoft"></span>
+          Formation
+        </h2>
+        <div class="space-y-4 text-sm">
+          <div class="card rounded-2xl bg-slate-900/90 border border-slate-800 p-4 hover:-translate-y-1 hover:border-primarySoft/60 transition-transform">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-semibold">Master 2 Data science et Machine learning</h3>
+                <p class="text-xs text-slate-400">CY Cergy Paris Université, Cergy</p>
+              </div>
+              <span class="text-xs text-slate-400">Sept. 2025 – En cours</span>
+            </div>
+            <p class="mt-2 text-xs text-slate-300">
+              IA, ML, vision par ordinateur, prise de décision, deep learning pour l’analyse d’images et de vidéos.
+            </p>
+          </div>
+
+          <div class="card rounded-2xl bg-slate-900/90 border border-slate-800 p-4 hover:-translate-y-1 hover:border-primarySoft/60 transition-transform">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-semibold">Mastère en Data Engineering</h3>
+                <p class="text-xs text-slate-400">École Centrale d'Électronique (ECE), Paris</p>
+              </div>
+              <span class="text-xs text-slate-400">Sept. 2024 – Avril 2025</span>
+            </div>
+            <p class="mt-2 text-xs text-slate-300">
+              Data management, Big Data, modélisation de schémas, optimisation de bases de données et pipelines de données.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PROJETS -->
+  <section id="projects" class="py-12 border-t border-slate-800/70">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex items-center justify-between mb-6">
+      <h2 class="text-xl font-semibold flex items-center gap-2">
+        <span class="h-6 w-1 rounded-full bg-primarySoft"></span>
+        Projets
+      </h2>
+      <!--
+      <span class="text-xs text-slate-400 uppercase tracking-[0.2em]">
+        Sélection
+      </span>
+      -->
+    </div>
+
+    <!-- Projets principaux (toujours affichés) -->
+    <div class="grid md:grid-cols-2 gap-4">
+      <!-- Projet 1 -->
+      <article class="relative rounded-xl border border-slate-800 bg-slate-950/60 hover:bg-slate-900/60 transition-colors p-4 flex flex-col gap-3">
+        <a href="https://github.com/SkillForge237/Real-Time-Crypto-Financial-Market-Stream"
+           target="_blank" rel="noreferrer"
+           class="absolute right-3 top-3 text-slate-500 hover:text-primarySoft transition"
+           title="Voir le projet sur GitHub">
+          <!-- Pin minimaliste -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 3l5 5-7.5 7.5M9 11l-6 6v4h4l6-6" />
+          </svg>
+        </a>
+        <div class="space-y-1.5">
+          <h3 class="text-sm font-medium text-slate-100">
+            Pipeline de traitement des données en temps réel
+          </h3>
+          <p class="text-xs text-slate-400">
+            Pipeline de streaming de données financières&nbsp;: ingestion, traitement, stockage
+            et visualisation quasi temps réel.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 mt-2">
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Kafka</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Spark</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Docker</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">PostgreSQL</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Power BI</span>
+        </div>
+      </article>
+
+      <!-- Projet 2 -->
+      <article class="relative rounded-xl border border-slate-800 bg-slate-950/60 hover:bg-slate-900/60 transition-colors p-4 flex flex-col gap-3">
+        <a href="https://github.com/SkillForge237/Classification-sur-le-Dataset-Titanic"
+           target="_blank" rel="noreferrer"
+           class="absolute right-3 top-3 text-slate-500 hover:text-primarySoft transition"
+           title="Voir le projet sur GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 3l5 5-7.5 7.5M9 11l-6 6v4h4l6-6" />
+          </svg>
+        </a>
+        <div class="space-y-1.5">
+          <h3 class="text-sm font-medium text-slate-100">
+            Classification sur le dataset Titanic
+          </h3>
+          <p class="text-xs text-slate-400">
+            Analyse exploratoire, feature engineering et comparaison de modèles pour prédire la survie des passagers.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 mt-2">
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Scikit-learn</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Matplotlib</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Seaborn</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Logistic Regression</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">K-Means / DBSCAN</span>
+        </div>
+      </article>
+    </div>
+
+    <!-- Bouton Voir plus / Voir moins -->
+    <div class="mt-6 flex justify-center">
+      <button id="toggleMoreProjects"
+              class="inline-flex items-center gap-2 text-xs sm:text-sm px-4 py-2 rounded-full border border-slate-800 text-slate-300 hover:border-primarySoft hover:text-primarySoft transition">
+        <span id="toggleMoreProjectsText">Voir plus de projets</span>
+        <svg id="toggleMoreProjectsIcon" xmlns="http://www.w3.org/2000/svg"
+             class="h-4 w-4 transition-transform" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Projets supplémentaires (accordéon) -->
+    <div id="moreProjects" class="grid md:grid-cols-2 gap-4 mt-6 hidden">
+      <!-- Projet supplémentaire 1 -->
+      <article class="relative rounded-xl border border-slate-800 bg-slate-950/60 hover:bg-slate-900/60 transition-colors p-4 flex flex-col gap-3">
+        <a href="https://github.com/SkillForge237/us_election_project"
+           target="_blank" rel="noreferrer"
+           class="absolute right-3 top-3 text-slate-500 hover:text-primarySoft transition"
+           title="Voir le projet sur GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 3l5 5-7.5 7.5M9 11l-6 6v4h4l6-6" />
+          </svg>
+        </a>
+        <div class="space-y-1.5">
+          <h3 class="text-sm font-medium text-slate-100">
+            Analyse des Élections Américaines 2024 avec Spark et PostgreSQL
+          </h3>
+          <p class="text-xs text-slate-400">
+            Ce projet analyse les données des élections américaines 2024 avec Spark (streaming en temps réel et batch), PostgreSQL et Jupyter, dans une architecture maître-esclaves déployée via Docker.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 mt-2">
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Spark</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">PySpark</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">PostgreSQL</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Jupyter Notebook</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Power BI</span>
+        </div>
+      </article>
+
+      <!-- Projet supplémentaire 2 -->
+      <article class="relative rounded-xl border border-slate-800 bg-slate-950/60 hover:bg-slate-900/60 transition-colors p-4 flex flex-col gap-3">
+        <a href="https://github.com/SkillForge237/la-poste-predictive-flux"
+           target="_blank" rel="noreferrer"
+           class="absolute right-3 top-3 text-slate-500 hover:text-primarySoft transition"
+           title="Voir le projet sur GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 3l5 5-7.5 7.5M9 11l-6 6v4h4l6-6" />
+          </svg>
+        </a>
+        <div class="space-y-1.5">
+          <h3 class="text-sm font-medium text-slate-100">
+            Prédiction des flux colis La Poste – Machine Learning, Airflow & Streamlit
+          </h3>
+          <p class="text-xs text-slate-400">
+            Prédiction journalière du flux de colis dans les centres de tri de La Poste. Pipeline complet : génération de données, modélisation LightGBM, orchestration via Airflow (Docker), stockage PostgreSQL et dashboard interactif Streamlit.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 mt-2">
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Scikit-learn / LightGBM</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Airflow</span>
+          <span class="px-2 py-0.5 rounded-full border border-slate-800 text-[11px] text-slate-300">Streamlit</span>
+        </div>
+      </article>
+    </div>
+  </div>
+  </section>
+
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="py-12 border-t border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-xl font-semibold mb-6 flex items-center gap-2">
+        <span class="h-6 w-1 rounded-full bg-primarySoft"></span>
+        Expérience professionnelle
+      </h2>
+
+      <div class="space-y-5">
+        <!-- Poste 1 -->
+        <article class="card rounded-2xl bg-slate-900/90 border border-slate-800 p-5 hover:-translate-y-1 hover:border-primarySoft/60 transition-transform">
+          <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+            <div>
+              <h3 class="font-semibold">Responsable informatique (PME)</h3>
+              <p class="text-xs text-slate-400">Studio Photo Lucas (SPL) SARL, Douala</p>
+            </div>
+            <span class="text-xs text-slate-400">Janv. 2023 – Déc. 2023</span>
+          </div>
+          <ul class="mt-3 text-sm text-slate-300 space-y-1.5">
+            <li>• Développement de pipelines d’intégration de données (SQL, Python, PySpark).</li>
+            <li>• Collaboration avec les équipes métier pour adapter les modèles de données.</li>
+          </ul>
+        </article>
+
+        <!-- Poste 2 -->
+        <article class="card rounded-2xl bg-slate-900/90 border border-slate-800 p-5 hover:-translate-y-1 hover:border-primarySoft/60 transition-transform">
+          <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+            <div>
+              <h3 class="font-semibold">Stagiaire développeur web</h3>
+              <p class="text-xs text-slate-400">OuiCare, Douala</p>
+            </div>
+            <span class="text-xs text-slate-400">Juil. 2020 – Nov. 2020</span>
+          </div>
+          <ul class="mt-3 text-sm text-slate-300 space-y-1.5">
+            <li>• Développement d’applications web et d’API avec PHP Laravel.</li>
+            <li>• Optimisation des bases de données (SQL Server, MySQL).</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETENCES TECHNIQUES -->
+  <section id="skills" class="py-12 border-t border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-xl font-semibold mb-6 flex items-center gap-2">
+        <span class="h-6 w-1 rounded-full bg-primarySoft"></span>
+        Compétences techniques
+      </h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 text-sm">
+        <div class="card rounded-2xl bg-slate-900/90 border border-slate-800 p-4 hover:-translate-y-1 hover:border-primarySoft/60 transition-transform">
+          <h3 class="font-semibold mb-3">Programmation</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">Python (Pandas, NumPy)</span>
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">Rust</span>
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">PHP Laravel</span>
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">SQL</span>
+          </div>
+        </div>
+
+        <div class="card rounded-2xl bg-slate-900/90 border border-slate-800 p-4 hover:-translate-y-1 hover:border-primarySoft/60 transition-transform">
+          <h3 class="font-semibold mb-3">ML / Deep Learning</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">Scikit-Learn</span>
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">TensorFlow</span>
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">Keras</span>
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">PyTorch</span>
+          </div>
+        </div>
+
+        <div class="card rounded-2xl bg-slate-900/90 border border-slate-800 p-4 hover:-translate-y-1 hover:border-primarySoft/60 transition-transform">
+          <h3 class="font-semibold mb-3">Visualisation</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">Power BI</span>
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">Matplotlib</span>
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">Seaborn</span>
+          </div>
+        </div>
+
+        <div class="card rounded-2xl bg-slate-900/90 border border-slate-800 p-4 hover:-translate-y-1 hover:border-primarySoft/60 transition-transform">
+          <h3 class="font-semibold mb-3">MLOps / Data</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">Docker</span>
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">Airflow</span>
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">Apache Kafka</span>
+            <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">Spark</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="py-12 border-t border-slate-800/70">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex items-center justify-between mb-6">
+      <h2 class="text-xl font-semibold flex items-center gap-2">
+        <span class="h-6 w-1 rounded-full bg-primarySoft"></span>
+        Certifications
+      </h2>
+      <!--
+      <span class="text-xs text-slate-500 uppercase tracking-[0.2em]">
+        Officielles
+      </span>
+      -->
+    </div>
+
+    <!-- Certifications principales (toujours affichées) -->
+    <div class="grid md:grid-cols-2 gap-5 text-sm">
+      <!-- Certif 1 -->
+      <article class="relative rounded-xl border border-slate-800 bg-slate-950/60 hover:bg-slate-900/60 transition p-4">
+        <a href="https://document-factory.datascientest.com/verify/76982563-6c55-496b-904b-f1d2cb959594" target="_blank"
+           class="absolute right-3 top-3 text-slate-500 hover:text-primarySoft transition"
+           title="Voir le certificat">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 3l5 5-7.5 7.5M9 11l-6 6v4h4l6-6" />
+          </svg>
+        </a>
+        <h3 class="font-semibold mb-1">Python pour les Data Scientists</h3>
+        <p class="text-xs text-slate-400 mb-2">DataScientest</p>
+        <p class="text-xs text-slate-300">
+          Manipulation, exploration et pipelines de données (Pandas, NumPy, visualisation).
+        </p>
+      </article>
+
+      <!-- Certif 2 -->
+      <article class="relative rounded-xl border border-slate-800 bg-slate-950/60 hover:bg-slate-900/60 transition p-4">
+        <a href="https://document-factory.datascientest.com/verify/7fb49bbb-5628-4de0-9ff2-cc3d8a4836cc" target="_blank"
+           class="absolute right-3 top-3 text-slate-500 hover:text-primarySoft transition"
+           title="Voir le certificat">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 3l5 5-7.5 7.5M9 11l-6 6v4h4l6-6" />
+          </svg>
+        </a>
+        <h3 class="font-semibold mb-1">Machine Learning</h3>
+        <p class="text-xs text-slate-400 mb-2">DataScientest</p>
+        <p class="text-xs text-slate-300">
+          ML supervisé / non supervisé, évaluation, tuning et bonnes pratiques MLOps.
+        </p>
+      </article>
+    </div>
+
+    <!-- Bouton voir plus -->
+    <div class="mt-6 flex justify-center">
+      <button id="toggleMoreCertifs"
+              class="inline-flex items-center gap-2 text-xs sm:text-sm px-4 py-2 rounded-full border border-slate-800 text-slate-300 hover:border-primarySoft hover:text-primarySoft transition">
+        <span id="toggleMoreCertifsText">Voir plus de certifications</span>
+        <svg id="toggleMoreCertifsIcon" xmlns="http://www.w3.org/2000/svg"
+             class="h-4 w-4 transition-transform" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Certifications supplémentaires (accordéon) -->
+    <div id="moreCertifs" class="grid md:grid-cols-2 gap-5 text-sm mt-6 hidden">
+
+      <!-- Exemple certif supplémentaire -->
+      <article class="relative rounded-xl border border-slate-800 bg-slate-950/60 hover:bg-slate-900/60 transition p-4">
+        <a href="https://www.freecodecamp.org/certification/fcce95386f1-7e12-4994-a209-c6a82ed58525/foundational-c-sharp-with-microsoft" target="_blank"
+           class="absolute right-3 top-3 text-slate-500 hover:text-primarySoft transition"
+           title="Voir le certificat">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 3l5 5-7.5 7.5M9 11l-6 6v4h4l6-6" />
+          </svg>
+        </a>
+        <h3 class="font-semibold mb-1">Free Foundational C# with Microsoft Certification</h3>
+        <p class="text-xs text-slate-400 mb-2">freecodecamp</p>
+        <p class="text-xs text-slate-300">
+          C#.
+        </p>
+      </article>
+      
+      <!-- Exemple certif supplémentaire 
+      <article class="relative rounded-xl border border-slate-800 bg-slate-950/60 hover:bg-slate-900/60 transition p-4">
+        <a href="#" target="_blank"
+           class="absolute right-3 top-3 text-slate-500 hover:text-primarySoft transition"
+           title="Voir le certificat">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 3l5 5-7.5 7.5M9 11l-6 6v4h4l6-6" />
+          </svg>
+        </a>
+        <h3 class="font-semibold mb-1">SQL & Data Warehousing</h3>
+        <p class="text-xs text-slate-400 mb-2">Google / Coursera</p>
+        <p class="text-xs text-slate-300">
+          Modèles en étoile, requêtes optimisées, ETL, bases relationnelles & analytiques.
+        </p>
+      </article>
+      -->
+
+    </div>
+  </div>
+  </section>
+
+
+  <!-- SOFT SKILLS / QUALITÉS -->
+  <section id="softskills" class="py-12 border-t border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-xl font-semibold mb-6 flex items-center gap-2">
+        <span class="h-6 w-1 rounded-full bg-primarySoft"></span>
+        Soft skills &amp; Qualités
+      </h2>
+
+      <div class="card rounded-2xl bg-slate-900/90 border border-slate-800 p-5 max-w-3xl hover:-translate-y-1 hover:border-primarySoft/60 transition-transform">
+        <p class="text-sm text-slate-300 mb-4">
+          Au-delà des compétences techniques, j’accorde une grande importance à la manière de collaborer, 
+          d’apprendre et de structurer le travail au quotidien.
+        </p>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700">Esprit d’équipe</span>
+          <span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700">Autonomie</span>
+          <span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700">Rigueur</span>
+          <span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700">Curiosité</span>
+          <span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700">Esprit analytique</span>
+          <span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700">Qualités rédactionnelles</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-12 border-t border-slate-800/70">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-xl font-semibold mb-4 flex items-center gap-2 justify-center">
+        <span class="h-6 w-1 rounded-full bg-primarySoft"></span>
+        Contact
+      </h2>
+      <p class="text-sm text-slate-300 mb-6 max-w-2xl mx-auto">
+        Intéressé(e) par mon profil pour un stage de 6 mois en 
+        <strong>Data science / Machine learning</strong> ou <strong>Data Engineering</strong> ?
+        N’hésitez pas à me contacter par email ou via LinkedIn.
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-4 text-sm">
+        <a href="mailto:kingrahman98@hotmail.com"
+           class="inline-flex items-center gap-2 bg-primarySoft text-slate-950 font-medium px-4 py-2.5 rounded-full hover:bg-primary transition">
+          Écrire un email
+        </a>
+        <a href="http://www.linkedin.com/in/moctarr" target="_blank" rel="noreferrer"
+           class="inline-flex items-center gap-2 border border-slate-700 text-slate-100 px-4 py-2.5 rounded-full hover:border-primarySoft hover:text-primarySoft transition">
+          Voir mon profil LinkedIn
+        </a>
+        <a href="https://github.com/SkillForge237" target="_blank" rel="noreferrer"
+           class="inline-flex items-center gap-2 border border-slate-700 text-slate-100 px-4 py-2.5 rounded-full hover:border-primarySoft hover:text-primarySoft transition">
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-800 py-5 text-center text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <p>© <span id="year"></span> King Rahman Moctarr Basiru. Tous droits réservés.</p>
+      <p>Portfolio construit avec HTML, TailwindCSS &amp; JS.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Année dynamique
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Menu mobile
+    const navToggle = document.getElementById('navToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    navToggle?.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Fermer menu mobile au clic
+    mobileMenu?.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Accordéon "Voir plus de projets"
+    const toggleBtn = document.getElementById('toggleMoreProjects');
+    const moreProjects = document.getElementById('moreProjects');
+    const toggleText = document.getElementById('toggleMoreProjectsText');
+    const toggleIcon = document.getElementById('toggleMoreProjectsIcon');
+
+    if (toggleBtn && moreProjects && toggleText && toggleIcon) {
+      toggleBtn.addEventListener('click', () => {
+        const isHidden = moreProjects.classList.contains('hidden');
+        moreProjects.classList.toggle('hidden');
+
+        if (isHidden) {
+          toggleText.textContent = 'Voir moins de projets';
+          toggleIcon.style.transform = 'rotate(180deg)';
+        } else {
+          toggleText.textContent = 'Voir plus de projets';
+          toggleIcon.style.transform = 'rotate(0deg)';
+        }
+      });
+    }
+
+    // Accordéon certifications
+    const toggleMoreCertifs = document.getElementById('toggleMoreCertifs');
+    const moreCertifs = document.getElementById('moreCertifs');
+    const toggleMoreCertifsText = document.getElementById('toggleMoreCertifsText');
+    const toggleMoreCertifsIcon = document.getElementById('toggleMoreCertifsIcon');
+
+    if (toggleMoreCertifs && moreCertifs) {
+      toggleMoreCertifs.addEventListener('click', () => {
+        const hidden = moreCertifs.classList.contains('hidden');
+        moreCertifs.classList.toggle('hidden');
+
+        if (hidden) {
+          toggleMoreCertifsText.textContent = "Voir moins de certifications";
+          toggleMoreCertifsIcon.style.transform = "rotate(180deg)";
+        } else {
+          toggleMoreCertifsText.textContent = "Voir plus de certifications";
+          toggleMoreCertifsIcon.style.transform = "rotate(0deg)";
+        }
+      });
+    }
+
+
+  </script>
+</body>
+</html>
